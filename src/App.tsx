@@ -89,7 +89,7 @@ const gallerySets = {
     "/imports/blancherie/local-poubelle.png",
   ],
   monod: [
-    "/imports/monod/enssemble-monod.PNG",
+    "/imports/monod/enssemble-monod.png",
     "/imports/monod/enjeux-monod.png",
     "/imports/monod/objectif.PNG",
     "/imports/monod/scenario3.jpg",
