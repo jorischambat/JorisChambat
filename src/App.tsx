@@ -91,7 +91,7 @@ const gallerySets = {
   monod: [
     "/imports/monod/enssemble-monod.png",
     "/imports/monod/enjeux-monod.png",
-    "/imports/monod/objectif.PNG",
+    "/imports/monod/objectif.png",
     "/imports/monod/scenario3.jpg",
     "/imports/monod/PROFILS18.jpg",
     "/imports/monod/PROFILS6.jpg",
@@ -135,11 +135,11 @@ const gallerySets = {
  
   integration: [
     "/imports/integration-sprint/immersion-1.png",
-    "/imports/integration-sprint/outil-1.JPG",
+    "/imports/integration-sprint/outil-1.jpg",
     "/imports/integration-sprint/homme-outil.jpg",
-    "/imports/integration-sprint/outil-2.JPG",
-    "/imports/integration-sprint/outil-3.JPG",
-    "/imports/integration-sprint/outil-4.JPG",
+    "/imports/integration-sprint/outil-2.jpg",
+    "/imports/integration-sprint/outil-3.jpg",
+    "/imports/integration-sprint/outil-4.jpg",
     "/imports/integration-sprint/Cartographie-acteur.jpg",
     "/imports/integration-sprint/tiers-lieu.png",
     "/imports/integration-sprint/parole-liberee.png",
