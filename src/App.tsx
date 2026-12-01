@@ -56,7 +56,7 @@ const gallerySets = {
      "src/imports/rua/IMG_1274.jpg",
   ],
   object: [
-    "src/imports/savon/cartographie.png",
+    "./src/imports/savon/cartographie.png",
     "src/imports/savon/poster.png",
     "src/imports/savon/proto-2.png",
     "src/imports/savon/visuel-proto.png",
