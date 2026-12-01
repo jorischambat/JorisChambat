@@ -37,7 +37,7 @@ const images = {
   workshop:
     "/imports/eddia-prototypage.jpg",
   sgar: "/imports/atelier-refugier.jpg",
-  notes: "/imports/app-migrant.JPG",
+  notes: "/imports/app-migrant.jpg",
   situ: "https://images.unsplash.com/photo-1674764809937-4eb93b7d587d?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&q=85&w=1600",
   dreal: "/imports/dreal.jpg",
   dinsi: "/imports/interface-grandlyon.jpg",
