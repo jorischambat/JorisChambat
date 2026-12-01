@@ -30,7 +30,7 @@ const fieldColors: Record<Exclude<Field, "Tous">, string> = {
 
 const images = {
   lagoon:
-    "./src/imports/rua.jpg",
+    "/src/imports/rua.jpg",
   soap: "src/imports/couv-savon.png",
   city: "src/imports/central-projet.png",
   park: "src/imports/solaize.png",
