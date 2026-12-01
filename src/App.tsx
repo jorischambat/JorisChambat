@@ -34,8 +34,7 @@ const images = {
   city: "/imports/central-projet.png",
   park: "/imports/solaize.png",
   monod: "/imports/monod.jpg",
-  workshop:
-    "/imports/eddia-prototypage.jpg",
+  workshop: "/imports/eddia-prototypage.jpg",
   sgar: "/imports/atelier-refugier.jpg",
   notes: "/imports/app-migrant.jpg",
   situ: "https://images.unsplash.com/photo-1674764809937-4eb93b7d587d?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&q=85&w=1600",
